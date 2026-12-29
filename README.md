@@ -9,6 +9,8 @@ no graphics yet but i'm working on it
 -Mii data
 -game clock (i hope)
 #### what dosen't works
+-actual screen drawing
+-everything what work's don't list
 ## credits: 
 recomp: ACNL recomp by VHBC https://github.com/VHBC/ACNLRecomp
 
