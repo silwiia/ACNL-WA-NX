@@ -8,6 +8,6 @@ no graphics yet but i'm working on it
 ## credits: 
 recomp: ACNL recomp by VHBC https://github.com/VHBC/ACNLRecomp
 
-##was AI used?
+## was AI used?
 yes (Claude Sonnet 5.6)
 
