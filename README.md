@@ -5,6 +5,6 @@ This is a port of ACNL welcome amiibo (WIP)
 
 status:
 
-credits:
+credits: 
 recomp: https://github.com/VHBC for https://github.com/VHBC/ACNLRecomp
 
