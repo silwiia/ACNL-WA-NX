@@ -8,7 +8,7 @@ This is a port of ACNL welcome amiibo (WIP) and this repo for now it's a placeho
 - **third milestoe: game started and draws on screen**
 
 ## status:
-OpenGL 4.3 draws on screen, the game works but runs BAD (no saltyNX so no fps overview but to see it's about 10 on stock clock and 20 with safe overclock (gpu 537, cpu 1427, ram 1331)
+OpenGL 4.3 draws on screen, the game works but runs BAD (no saltyNX so no fps overview but to see it's about 10 on stock clock and 20 with safe overclock (gpu 537, cpu 1427, ram 1331), update: with 1600 of ram (dock clock) the game runs fine
 
 #### what works:
 - draws
