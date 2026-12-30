@@ -5,7 +5,7 @@ This is a port of ACNL welcome amiibo (WIP) and this repo for now it's a placeho
 
 - **first milestone: game loaded the first module (ModuleIncSave) on 29/12/2026**
 - **second milestone: OpenGL 4.3 draws on screen on 29/12/2026**
-- **third milestoe: game started and draws on screen
+- **third milestoe: game started and draws on screen**
 
 ## status:
 OpenGL 4.3 draws on screen, for now basic colours
