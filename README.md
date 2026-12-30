@@ -16,6 +16,7 @@ OpenGL 4.3 draws on screen, the game works but runs BAD (no saltyNX so no fps ov
 - Mii data (Mii data) 
 - game clock (i hope) 
 #### what dosen't works
+- saves :(
 - everything not listed on what works (above) 
 ## credits: 
 recomp: ACNL recomp by VHBC https://github.com/VHBC/ACNLRecomp
